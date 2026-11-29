@@ -1,0 +1,1 @@
+Synthetic scaffold database package for GTI Tech Assistant. Expand with verified OEM data before production use.
